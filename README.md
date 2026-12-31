@@ -1,3 +1,9 @@
+
+🤩🥰😎 
+<img width="1800" height="1310" alt="PenguinCoach_IP_Portfolio_2026_EN" src="https://github.com/user-attachments/assets/2de16e44-e3a3-4ca4-90eb-4d9c2d25cb55" />
+
+
+
 **W610 AI 안경 검수 체크리스트** · [한글](docs/w610-inspection-checklist.md) · [English](docs/w610-inspection-checklist.en.md)
 
 # Meet Your 24/7 AI Agent
